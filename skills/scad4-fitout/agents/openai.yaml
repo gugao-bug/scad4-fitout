@@ -1,0 +1,4 @@
+interface:
+  display_name: "超绘工装施工图"
+  short_description: "用超绘 SCAD4 深化工装平面、立面与大样，按原生模板编册校审"
+  default_prompt: "使用 $scad4-fitout 深化本项目的室内施工图，先核对底图、样板和图框，再按超绘原生流程出图校审。"
