@@ -5,7 +5,7 @@
 ## 盘点实际配置
 
 ```powershell
-python -X utf8 -B scripts/inspect_scad.py '.\项目配置\超绘配置11' --match 'SD_(YY|SDS|TDA|DDA|BDD|ML|TCL|CLB)$|墙体|空间|开关|窗'
+python -X utf8 -B scripts/inspect_scad.py '.\项目配置\超绘配置11' --match 'SD_(YY|SDS|TDA|DDA|T3D|BDD|ML|TCL|CLB)$|墙体|空间|开关|窗'
 ```
 
 路径取当前 YY 所选目录，不要单凭同名目录推断。`--match` 只筛选快捷键结果，省略则列全部；读 `function_count`、`matches`、`frames`、`dwg_files`、图层 ID 和属性、各图种层设置、填充库及说明占位符。`frames` 是清单，目录中额外 DWG 不一定在 YY 可选。若 `issues` 有值，检查缺件或版本差异；匹配为空不代表插件无此功能。配置存在也不证明当前实例已加载。

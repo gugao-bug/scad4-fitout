@@ -14,7 +14,7 @@
 
 ## TCL 与材料核对
 
-- 墙面按[完成面记录](wall-finishes.md)逐段核对 SU 已确认材料、CAD 完成面图与构造做法表。材料编号标识用材，做法编号区分基层和工序；同做法的分层厚度及总厚应一致，不能从 TCL 材料名称反推厚度。
+- 墙面按[完成面记录](wall-finishes.md)逐段核对所选模型（SU 或超绘 T3D）的已确认材料、CAD 完成面图与构造做法表。材料编号标识用材，做法编号区分基层和工序；同做法的分层厚度及总厚应一致，不能从 TCL 材料名称反推厚度。
 - 用 **TCL** 统计图中材料，**CLB** 输出默认材料库，不能当此次用料。门窗统计查 TMC。按实际范围复核模型材料引出块，如 `SD_SinRec-*`、`SD_DouRec-*`，包括 SDS 专属层。剔除图例、参数块、家具圆号、备份区域和重复表达；匿名动态块另查有效名。
 - 构建一条材料记录：`代码+编号｜标准名｜房间及具体部位｜顶/地/墙/其他｜规格｜基层与收口｜燃烧性能设计要求及依据｜引出来源｜计量依据`。材料域内统一 `PT01` 与 `PT-01` 写法，和图号独立。同号异材查源头并修订所有引用；同材不同规格/等级不要误合并。双向检查有标无表、有表无标和专用材料。
 - ML 先保存本机小样，按界面逐项验证后再填，保存项目专用 JSON。常见 `entryName, engineeringType, spaceType, drawingDate`，`catalogs[]` 中 `name, numPrefix, planSel, ele, del`，`materials[]` 中 `materialCode, materialName_CN, materialUnits[]`，单项 `num, name, fireRating, position, category, remark`。保留未知键，日期以项目为准。

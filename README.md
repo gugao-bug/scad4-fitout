@@ -16,9 +16,11 @@
 
 ```text
 使用 $scad4-fitout，深化当前 CAD 中的住宅平面。另附的 DWG 只作制图样板。
-开图先问我选哪个 YY 图框。确认后检查家具，再确认天花和每个空间的地面。
-地铺完成后用 SU 建框架、试墙面材料，联网核实工艺，回 CAD 画完成面图。
-完成平面给我审核，先不做立面。
+开图先问我选哪个 YY 图框。向导只取制图顺序，图层沿用本项目标准。
+先核原始底图、方案和拆建，再查固定家具和活动家具，定天花、布灯、逐室铺地。
+地铺完成后先问我用 SU 建模还是用超绘 T3D 快捷键同步模型。
+按选定路线建框架、试墙面材料，联网核实工艺，回 CAD 画完成面图。
+再做灯具控制和委托范围内的水电点位。平面完成后给我审核，先不做立面。
 ```
 
 ```text
@@ -32,9 +34,10 @@
 |阶段|关键内容|
 |---|---|
 |[开图](skills/scad4-fitout/SKILL.md)|第一问确认本项目 YY 图框。核对底图、样板、图库、图层与工作副本|
-|[平面深化](skills/scad4-fitout/references/drawing.md)|先查家具，天花选自动生成或采用已有方案，定案后逐空间确认地面并布置|
-|[SU 框架与完成面](skills/scad4-fitout/references/wall-finishes.md)|通过 SketchUp MCP 建模、逐墙选材，联网核实工艺和厚度，回 CAD 绘制并标注完成面|
-|[平面生成与排版](skills/scad4-fitout/references/drawing.md)|核对实际拆建，完成全部布置后用 SDS 生成，逐张校核机电拉线、尺寸和统计，再用 PB 排版|
+|[制图向导 01–10](skills/scad4-fitout/references/drawing.md)|原始墙体结构 → 原始门、窗、栏杆 → 其他原始构件 → 原始图成图 → 平面方案结构 → 固定家具布置 → 活动家具布置 → 天花造型 → 灯具布置 → 地面铺装。只取步骤顺序，使用项目自己的图层|
+|[建模与完成面](skills/scad4-fitout/references/wall-finishes.md)|先询问选用 SU（SketchUp MCP）还是超绘 T3D（同步模型）。按选定路线建模、逐墙选材，联网核实工艺和厚度，回 CAD 绘制并标注完成面|
+|[制图向导 11–12](skills/scad4-fitout/references/drawing.md)|灯具控制 → 水电点位。按委托范围落实，核对回路、安装高度及完成面定位|
+|[平面生成与排版](skills/scad4-fitout/references/drawing.md)|按实际拆建和委托范围选图，完成全部布置后用 SDS 生成，逐张校核机电拉线、尺寸和统计，再用 PB 排版|
 |[立面与大样](skills/scad4-fitout/references/elevation-depth.md)|LL 起底架，每画一面就用 TCC、THH 等完成该面的天花、梁位与收口，核准后再换面。全部通过后 LPB 排版，最后画独立大样并用 DPB 排版|
 |[编册与发布](skills/scad4-fitout/references/publishing.md)|目录 → 平面 → 立面 → 大样；按页整合 ML 原生内容和自制内容，TCL 材料复核，逐页核对图签|
 |[只读检查工具](skills/scad4-fitout/references/checks.md)|读取当前配置，检查 DXF 图签、视口锁定、图纸顺序与 ML 材料编号|
@@ -43,7 +46,7 @@
 
 实际绘图需要本机 AutoCAD、已加载的超绘 SCAD4、项目授权使用的图库与图框，以及可操作 CAD 的 MCP 或其他可用接口。仓库仅包含 Skill 和辅助脚本，不含软件、图库、图纸或商业插件。各版本命令、材料枚举、图层映射以本机配置为准。
 
-框架建模和试材需要可连接的 SketchUp MCP，核实墙面施工工艺需要联网查阅技术资料。
+选 SU 时需要可连接的 SketchUp MCP；选 T3D 时使用当前超绘的「同步模型」命令和对应三维方案，无需连接 SU。核实墙面施工工艺需要联网查阅技术资料。
 
 配置盘点脚本只用 Python 标准库；DXF 检查另需 `ezdxf`，推荐 Python 3.9+。两者均为只读工具，可独立使用。检查结果无法替代原生再生成测试、打印审阅和专业设计复核。
 
