@@ -33,6 +33,8 @@
 
 ## 包含的流程
 
+施工图默认按[三级现场施工深度](skills/scad4-fitout/references/construction-review.md)校审，复杂定制造型按需要局部深化到四级加工安装。分级是本技能的工作约定。仅做方案、报价、审图或局部返修时按委托范围执行。
+
 |阶段|关键内容|
 |---|---|
 |[开图](skills/scad4-fitout/SKILL.md)|第一问确认本项目 YY 图框。核对底图、样板、图库、图层与工作副本|
@@ -41,6 +43,7 @@
 |[制图向导 11–12](skills/scad4-fitout/references/drawing.md)|灯具控制 → 水电点位。按委托范围落实，核对回路、安装高度及完成面定位|
 |[平面生成与排版](skills/scad4-fitout/references/drawing.md)|按实际拆建和委托范围选图，完成全部布置后用 SDS 生成，逐张校核机电拉线、尺寸和统计，用超绘 PB 一次排齐平面图和视口，核对 YY 图框及分图图层；在 CAD 给用户看，明确确认后才开始立面|
 |[立面与大样](skills/scad4-fitout/references/elevation-depth.md)|LL 起底架，每画一面就用 TCC、THH 等完成该面的天花、梁位与收口，核准后再换面。全部通过后 LPB 排版，交用户审立面，再从平立面实位截取大样、回标索引并用 DPB 排版|
+|[逐空间施工模拟](skills/scad4-fitout/references/construction-review.md)|逐处核横剖、竖剖及局部放大。按木工、焊工、金属加工、电工、泥工和项目经理的实际工序核放线、连接、收口、安装、检修及专业配合。可解决的缺图先补，待外部确认的条件定位到具体部位|
 |[编册与发布](skills/scad4-fitout/references/publishing.md)|目录 → 平面 → 立面 → 大样；按页整合 ML 原生内容和自制内容，TCL 材料复核，逐页核对图签|
 |[只读检查工具](skills/scad4-fitout/references/checks.md)|读取当前配置，检查 DXF 图签、视口锁定、图纸顺序与 ML 材料编号，按指定布局双向核对大样索引与标题|
 

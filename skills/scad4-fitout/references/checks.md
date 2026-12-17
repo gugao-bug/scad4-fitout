@@ -1,5 +1,7 @@
 # 只读核查工具
 
+审查施工深度时，先按[逐空间施工模拟](construction-review.md)从原平立面、模型和现场条件独立列出应有构件与剖面。下列工具只能检查已有记录；一处造型的索引和大样同时缺失时，配对检查仍可能通过。
+
 从本技能根目录运行，替换示例路径。推荐 Python 3.9+，第二个工具需 `ezdxf`，优先用已有 CAD MCP Python 环境。两者向标准输出写 UTF-8 JSON，不启动 CAD、不保存图纸。Windows PowerShell 读中文输出时可先设 `[Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)`。若需归档，使用 UTF-8 存入本项目工作目录，勿覆盖源配置。
 
 ## 盘点实际配置
